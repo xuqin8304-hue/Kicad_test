@@ -1,0 +1,7 @@
+*.xml 
+*.dsn 
+*.lck
+Fp-info-cache 
+*Gerber/* 
+*backups/*
+.history/
